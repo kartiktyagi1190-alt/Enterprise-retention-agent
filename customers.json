@@ -1,0 +1,12 @@
+{
+  "VIP-123": {
+    "customer_id": "VIP-123",
+    "name": "Alice Smith",
+    "tier": "VIP"
+  },
+  "STD-456": {
+    "customer_id": "STD-456",
+    "name": "Bob Jones",
+    "tier": "Standard"
+  }
+}
